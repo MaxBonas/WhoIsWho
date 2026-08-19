@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Firebase configuration is environment-specific and must not be committed.
+app/google-services.json
